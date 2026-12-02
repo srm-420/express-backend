@@ -4,9 +4,9 @@ Backend REST API for an event management and ticket booking system built with No
 
 ## Links
 
-- Live URL: https://your-live-api-url.onrender.com
-- GitHub Repo: https://github.com/your-username/Assignment_2
-- Video Walkthrough: https://drive.google.com/your-video-link
+- Live URL: https://express-backend-r8fn.onrender.com
+- GitHub Repo: https://github.com/srm-420/express-backend
+
 
 ## Tech Stack
 
